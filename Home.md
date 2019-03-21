@@ -22,9 +22,23 @@ Battleship is a war-themed computer game which is designed to be played by 2 pla
 ![gameflow](https://user-images.githubusercontent.com/39117755/54736209-07aec900-4be5-11e9-932f-cabac095b55f.png)
 
 **4. User Interface** (S)
-For any of the screens you have noted, describe the details. Be particular about the
-in-game interaction the player does. Note visual changes and sounds that would be
-played.
+
+![](https://user-images.githubusercontent.com/48541644/54736947-92dd8e00-4be8-11e9-83dd-863288afd3b8.jpeg)
+Main Menu
+From this screen, it can be seen that the player has a few options select from, notably the “Start Game” button, settings, help, leaderboard, ships and also the news. By clicking the “Start Game” button, it will bring the user to the Game Mode page.
+
+Game Mode
+In this page the user can either select “Online Multiplayer”, “Local Multiplayer”, “Single-Player” or go back to the previous page. After selecting one of the game modes, it bring the user to the Difficulty page.
+
+Difficulty Page
+There are 3 game modes to choose from, easy, normal and hard. The back button is also there for convenience of use. After selecting the difficulty, there will be brought to the page to arrange their ship positions.
+
+Ship Arrangement Page
+In this page, the user can arrange their ship, save the positions, use an auto function to arrange the ships and, also change the rules of the game. After this, they can click start to begin the game.
+
+Scoreboard
+After finishing the match, the scores are displayed and the user and choose either to rematch or continue which will bring them back to the Main Menu. 
+
 
 **5. Gameplay** (J)
 Describe the mechanics or rules of the game. For example, what is the result of a
