@@ -32,5 +32,17 @@ player move, what is a legal move, and so on. Think about what events occur
 during game play, and what would be needed (such as rules, images or sounds).
 
 **6. Assets:** (D)
-List what assets are needed. This includes images and sounds. There is no need
-for actual images, just a clear list of what is needed. 
+1.Intro image
+2.Background menu image
+3.Menu theme
+4.Game board image
+5.In-game music
+6.Explosion sounds
+7.Battleship game entity images
+8.Explosion animation
+9.Victory animation
+10.Victory music
+11.Defeat animation
+12. Defeat music
+13.Selection sound
+14.In-game selection sound
