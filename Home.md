@@ -34,4 +34,3 @@ during game play, and what would be needed (such as rules, images or sounds).
 **6. Assets:** (D)
 List what assets are needed. This includes images and sounds. There is no need
 for actual images, just a clear list of what is needed. 
-XXXXXXXXXXXXX
