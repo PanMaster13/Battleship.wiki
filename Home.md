@@ -17,7 +17,7 @@ Battleship is a war-themed computer game which is designed to be played by 2 pla
 
 **3. Game flow.** (D)
 
-![gameflow](https://user-images.githubusercontent.com/39117755/54736209-07aec900-4be5-11e9-932f-cabac095b55f.png)
+![gameflow](https://user-images.githubusercontent.com/39117755/54737966-2ca73a00-4bed-11e9-8577-05465ff01646.png)
 
 **4. User Interface** (S)
 
