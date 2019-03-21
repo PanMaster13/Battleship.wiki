@@ -23,7 +23,7 @@ Battleship is a war-themed computer game which is designed to be played by 2 pla
 
 **4. User Interface** (S)
 
-<img src = "https://user-images.githubusercontent.com/48541644/54736947-92dd8e00-4be8-11e9-83dd-863288afd3b8.jpeg"/>
+<img src = "https://user-images.githubusercontent.com/48541644/54736947-92dd8e00-4be8-11e9-83dd-863288afd3b8.jpeg" width=100 height=100 />
 
 Main Menu
 From this screen, it can be seen that the player has a few options select from, notably the “Start Game” button, settings, help, leaderboard, ships and also the news. By clicking the “Start Game” button, it will bring the user to the Game Mode page.
