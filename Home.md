@@ -55,7 +55,8 @@ After finishing the match, the scores are displayed and the user and choose eith
 **5. Gameplay** (J)
 Describe the mechanics or rules of the game. For example, what is the result of a
 player move, what is a legal move, and so on. Think about what events occur
-during game play, and what would be needed (such as rules, images or sounds).
+during game play, and what would be needed (such as rules, images or sounds). <br/>
+During gameplay, the players get to arrange their battleships on a 10x10 grid. Each battleship occupies a certain number of squares on the grid and can be rotated to face vertically or horizontally on the grid. Once the players have done their ship arrangements, both players will be presented an empty 10x10 grid that represents their opponent’s plane. The ships will be hidden and the players would have to guess where their ships are by pressing on each individual grid. One of the players will be randomly selected to start first. When a player press a square unit on a grid, it would result is either a “Hit” situation or a “Miss” situation. A “Hit” situation occurs when the square unit selected by the player is actually a part of the battleship. Once that happens, that part of the battleship will be damaged and will be rendered unselect able.
 
 **6. Assets:** (D)
 * Intro image
