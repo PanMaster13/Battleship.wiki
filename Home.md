@@ -2,7 +2,6 @@ Welcome to the Battleship WIKI!
 
 ![battleship_intro](https://www.thoughtco.com/thmb/fv5ePW4qRp3ZpiulaTCGXYOj8JY=/768x0/filters:no_upscale():max_bytes(150000):strip_icc()/yamato-1941-large-56a61c3a5f9b58b7d0dff711.jpg)
 
-![](https://i.kym-cdn.com/entries/icons/original/000/014/792/unknown.png)
 
 **1. Team and Title Details**
 Team Members:
@@ -34,3 +33,4 @@ during game play, and what would be needed (such as rules, images or sounds).
 **6. Assets:** (D)
 List what assets are needed. This includes images and sounds. There is no need
 for actual images, just a clear list of what is needed. 
+XXXXXXXXXXXXX
