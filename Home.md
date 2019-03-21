@@ -28,14 +28,22 @@ Battleship is a war-themed computer game which is designed to be played by 2 pla
 Main Menu
 From this screen, it can be seen that the player has a few options select from, notably the “Start Game” button, settings, help, leaderboard, ships and also the news. By clicking the “Start Game” button, it will bring the user to the Game Mode page.
 
+<img src="https://user-images.githubusercontent.com/48541644/54736950-95d87e80-4be8-11e9-873a-8da80ecbfddc.jpeg" width=300 height=400 />
+
 Game Mode
 In this page the user can either select “Online Multiplayer”, “Local Multiplayer”, “Single-Player” or go back to the previous page. After selecting one of the game modes, it bring the user to the Difficulty page.
+
+<img src="https://user-images.githubusercontent.com/48541644/54736951-983ad880-4be8-11e9-9a25-1f05595882ad.jpeg" width=300 height=400 />
 
 Difficulty Page
 There are 3 game modes to choose from, easy, normal and hard. The back button is also there for convenience of use. After selecting the difficulty, there will be brought to the page to arrange their ship positions.
 
+<img src="https://user-images.githubusercontent.com/48541644/54736955-9a049c00-4be8-11e9-8305-d7287dd0e5a2.jpeg" width=300 height=400 />
+
 Ship Arrangement Page
 In this page, the user can arrange their ship, save the positions, use an auto function to arrange the ships and, also change the rules of the game. After this, they can click start to begin the game.
+
+<img src="https://user-images.githubusercontent.com/48541644/54736957-9bce5f80-4be8-11e9-9bc5-5d8890ab3d81.jpeg" width=300 height=400 />
 
 Scoreboard
 After finishing the match, the scores are displayed and the user and choose either to rematch or continue which will bring them back to the Main Menu. 
