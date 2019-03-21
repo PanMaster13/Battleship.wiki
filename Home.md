@@ -15,6 +15,7 @@ Game Title: BattleShip
 **2. Overview of the gameplay.** (J)
 A very short description of the story (a few sentences), target platform, visual style
 and audio style. https://www.thesprucecrafts.com/the-basic-rules-of-battleship-411069
+Battleship is a war-themed computer game which is designed to be played by 2 players. It originates from the plastic board game that was marketed by the Milton Bradley Company in 1967. The board game is now owned by Hasbro as they acquired Milton Bradley in 1984. The objective of this game is that players guess where the opponent’s battleships are in a 2D grid. The player who has sunk all the opponent’s battleships is the winner.
 
 **3. Game flow.** (D)
 Show the basic screens of the game and how a player can get between each. (See
