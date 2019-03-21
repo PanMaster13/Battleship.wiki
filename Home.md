@@ -1,2 +1,1 @@
-Welcome to the Bae-ttleship wiki!
-lmao 
+Welcome to the Battleship WIKI!
