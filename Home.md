@@ -11,7 +11,8 @@ Team Members:
 
 Game Title: BattleShip
 
-
+**2. Overview of the gameplay.**
+Battleship is a war-themed computer game which is designed to be played by 2 players. It originates from the plastic board game that was marketed by the Milton Bradley Company in 1967. The board game is now owned by Hasbro as they acquired Milton Bradley in 1984. The objective of this game is that players guess where the opponent’s battleships are in a 2D grid. The player who has sunk all the opponent’s battleships is the winner. The target platform is mobile devices like smartphones, tablets, IPads and others. The visual style would be a 2D overview of the grid with 2D models of the ships with modern effects. The audio style would also be modern type like “Boom” effect if a battleship is hit or the “Sink” effect when a battleship sinks.
 
 
 **3. Game flow.**
