@@ -51,7 +51,8 @@ In this page, the user can arrange their ship, save the positions, use an auto f
 
 After finishing the match, the scores are displayed and the user and choose either to rematch or continue which will bring them back to the Main Menu. 
 
-
+**5. Gameplay**
+During gameplay, the players get to arrange their battleships on a 10x10 grid. Each battleship occupies a certain number of squares on the grid and can be rotated to face vertically or horizontally on the grid. Once the players have done their ship arrangements, both players will be presented an empty 10x10 grid that represents their opponent’s plane. The ships will be hidden and the players would have to guess where their ships are by pressing on each individual grid. One of the players will be randomly selected to start first. When a player press a square unit on a grid, it would result is either a “Hit” situation or a “Miss” situation. A “Hit” situation occurs when the square unit selected by the player is actually a part of the battleship. Once that happens, that part of the battleship will be damaged and will be rendered unselectable. Additionally, the player that manages to "Hit" that turn gets an additional chance to select another square unit. On the other hand, a "Miss" situation occurs when the player selects a square unit that is empty. This means that there is nothing in the selected square unit, and it will be rendered unselectable. That player's turn will be over and the other player gets a turn to pick a square unit. This continues on until all of the battleships of any player in that turn is destroyed. That player will lose and the other player will be considered the winner.
 
 
 **6. Assets:**
