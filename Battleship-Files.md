@@ -1,4 +1,3 @@
-# Battleship Files
 ## bin Folder
 ### Debug folder
 •	Resources Folder
