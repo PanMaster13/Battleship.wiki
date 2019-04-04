@@ -78,9 +78,7 @@ For coding conventions, follow this [link](https://github.com/ktaranov/naming-co
 For commenting, please enter this [link](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions).
 Example, of commenting standards below.
 ```
-//Function Name
-//Function use
-
+//Function name and use
 funcName(param)
      //what code does (where relevant)
      code
