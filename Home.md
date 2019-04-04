@@ -76,13 +76,13 @@ After finishing the match, the scores are displayed and the user and choose eith
 [Link](https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md)
 
 For commenting, do as below.
-<br/>
-//Function name<br>
-//Function use<br>
-funcAction(paramenter){<br>
-       &nbsp;param=value;
-       //What the below code does,
-       while(true){
-             code does something....
-       }        
-}
+
+`//Function name`
+`//Function use`
+`funcAction(paramenter){`
+       `param=value;<br>`
+       `//What the below code does,`
+       `while(true){`
+             `code does something....`
+       `}        `
+`}`
