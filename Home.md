@@ -70,3 +70,6 @@ After finishing the match, the scores are displayed and the user and choose eith
 * Defeat music
 * Selection sound
 * In-game selection sound
+
+**7. Coding Standard**
+[Link](https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md)
