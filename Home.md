@@ -78,9 +78,9 @@ After finishing the match, the scores are displayed and the user and choose eith
 For commenting, do as below.
 <br/>
 //Function name<br>
-//Function use
-funcAction(paramenter){
-       param=value;
+//Function use<br>
+funcAction(paramenter){<br>
+       &nbsp;param=value;
        //What the below code does,
        while(true){
              code does something....
