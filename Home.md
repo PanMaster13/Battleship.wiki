@@ -74,3 +74,14 @@ After finishing the match, the scores are displayed and the user and choose eith
 **7. Coding Standard**
 
 [Link](https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md)
+
+For commenting, do as below.
+`//Function name`
+`//Function use`
+`funcAction(paramenter){`
+       `param=value;`
+       `//What the below code does,`
+       `while(true){`
+             `code does something....`
+       `}        `
+`}`
