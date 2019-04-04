@@ -76,7 +76,7 @@ After finishing the match, the scores are displayed and the user and choose eith
 For coding conventions, follow this [link](https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md)
 
 For commenting, please enter this [link](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions).
-
+Example, of commenting standards below.
 ```
 //Function Name
 //Function use
