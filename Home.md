@@ -78,10 +78,12 @@ For coding conventions, follow this [link](https://github.com/ktaranov/naming-co
 For commenting, please enter this [link](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions).
 Example, of commenting standards below.
 ```
-//Function name and use
-funcName(param)
-     //what code does (where relevant)
-     code
+///<summary>
+///Method name and explain method use
+///<param name="varName">explanation of parameter</param>  if no param is okay, no need this. remove the <param></param>
+funcName(param varName){
+     //explain what code does if relevant
+     codecodecode
 }
 ```
 
