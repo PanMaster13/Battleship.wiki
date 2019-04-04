@@ -77,11 +77,13 @@ For coding conventions, follow this [link](https://github.com/ktaranov/naming-co
 
 For commenting, please enter this [link](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions).
 
-`//Function Name<br>
+```
+//Function Name
 //Function use
-</br>
-funcName(param){//</br>
-     //what code does (where relevant)</br>
-     code</br>
-}`
+
+funcName(param)
+     //what code does (where relevant)
+     code
+}
+```
 
