@@ -79,9 +79,9 @@ For commenting, please enter this [link](https://docs.microsoft.com/en-us/dotnet
 
 `//Function Name<br>
 //Function use
-<br>
-funcName(param){//<br>
-     //what code does (where relevant)<br>
-     code<br>
+</br>
+funcName(param){//</br>
+     //what code does (where relevant)</br>
+     code</br>
 }`
 
