@@ -73,16 +73,7 @@ After finishing the match, the scores are displayed and the user and choose eith
 
 **7. Coding Standard**
 
-[Link](https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md)
+For coding conventions, follow this [link](https://github.com/ktaranov/naming-convention/blob/master/C%23%20Coding%20Standards%20and%20Naming%20Conventions.md)
 
-For commenting, do as below.
+For commenting, please enter this [link](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/inside-a-program/coding-conventions).
 
-`//Function name`
-`//Function use`
-`funcAction(paramenter){`
-       `param=value;<br>`
-       `//What the below code does,`
-       `while(true){`
-             `code does something....`
-       `}        `
-`}`
