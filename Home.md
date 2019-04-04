@@ -80,6 +80,7 @@ Example, of commenting standards below.
 ```
 ///<summary>
 ///Method name and explain method use
+///</summary>
 ///<param name="varName">explanation of parameter</param>  if no param is okay, no need this. remove the <param></param>
 funcName(param varName){
      //explain what code does if relevant
