@@ -89,8 +89,9 @@ funcName(param varName){
 ```
 
 **8. Changes to the Battleship game before and after conversion from VB to C#**
+
 In the VB version of the game
------------------------------
+
 * In the deployment phase:
   * The placement of the ship is offset by 3 spaces downwards on the 
     vertical axes.
@@ -99,8 +100,9 @@ In the VB version of the game
 * In the game phase:
   * Scoreboard does not show up after the game, only after winning the game does it show.
   * AI difficulty is set to high even though set to other difficulty.
+
 In the C# version of the game
------------------------------
+
 *In the deployment phase
   * The placement of the ship is offset by 3 spaces downwards on the 
     vertical axes.
