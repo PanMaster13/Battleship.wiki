@@ -98,3 +98,17 @@ In the VB version of the game
     ship intersection warning.
 * In the game phase:
   * Scoreboard does not show up after the game, only after winning the game does it show.
+  * AI difficulty is set to high even though set to other difficulty.
+In the C# version of the game
+-----------------------------
+*In the deployment phase
+  * The placement of the ship is offset by 3 spaces downwards on the 
+    vertical axes.
+  * Randomizing the ship positions does not take into account the ship unit intersection prompting 
+    ship intersection warning.
+*In the game phase
+  * Scoreboard does not show up after the game, only after winning the game does it show.
+  * AI difficulty is set to high even though set to other difficulty.
+  * No notification if AI hit or miss a player ship.
+
+It is observed that after conversion, the only issue is that no notification for hit or miss for the AI in game phase.
