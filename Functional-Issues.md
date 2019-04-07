@@ -35,3 +35,5 @@ Update after changing from VB to C#:
 11. The splash and hit sound when its the AI's turn to play does not play.
 
 12. The mini screen that indicates the player's grid does not update in real time (only updates once the AI finishes its turn).
+
+13. AI difficulty will always be hard regardless of setting choice.
