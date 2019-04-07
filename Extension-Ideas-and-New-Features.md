@@ -21,3 +21,7 @@
 11. **Add a ships left text**[_Optional_]<br/> - A "Ships Left" text should be added to inform the player how many enemy ships are left in the battlefield.<br/>
 
 12. **Situation when a player wins or loses a game**<br/>- When the player wins or loses the game, a display screen indicating how many turns they've spent, ships left, shots, hits, and others should be added before returning to the main menu, giving the indication to the player that the game has finished.<br/>
+
+Update after changing from VB to C#:
+
+13. **Records the playing session of the highest scoring player**<br/> - Allows the player with the highest score to save his/her recording and can be played from the high scores screen (only if the score is the highest).<br/>
